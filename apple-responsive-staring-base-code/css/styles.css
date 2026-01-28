@@ -1,0 +1,458 @@
+/* General Styling*/
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+a {
+  color: #06c;
+}
+
+img {
+  max-width: 100%;
+}
+
+.white {
+  color: #fff;
+}
+
+.black {
+  color: #1d1d1f;
+}
+
+.grey {
+  color: #86868b;
+}
+
+.top-50 {
+  margin-top: 50px;
+}
+
+.top-100 {
+  margin-top: 100px;
+}
+
+/* Header Style */
+.nav-wrapper {
+  background: rgba(0, 0, 0, 0.8);
+  font-size: 0.85em;
+  font-weight: 200;
+}
+
+.nav-wrapper ul li a {
+  color: #fff;
+}
+
+.navbar-toggler {
+  color: #fff;
+}
+
+.nav-item {
+  text-align: left !important;
+  padding: 4px 0;
+  border-bottom: 1px solid #4b4b4b;
+}
+
+/* Footer Styling */
+.footer-wrapper {
+  background-color: #f5f5f7;
+  color: #86868b;
+  font-size: 0.7em;
+}
+
+.footer-wrapper ul {
+  list-style: none;
+  padding-bottom: 10px;
+  padding-inline-start: 0px;
+}
+
+.footer-wrapper ul a {
+  color: #515154;
+  text-decoration: none;
+}
+
+.my-apple-wrapper {
+  padding-bottom: 15px;
+  margin-top: 10px;
+}
+
+.copyright {
+  margin-top: 15px;
+}
+
+.footer-country {
+  margin-top: 8px;
+}
+
+.flag-wrapper {
+  display: inline-block;
+  vertical-align: middle;
+  padding-right: 5px;
+}
+
+.footer-country-name {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.footer-links-terms ul {
+  display: flex;
+}
+
+.footer-links-terms ul li a {
+  border-right: 1px solid #d2d2d7;
+  padding: 0 5px;
+}
+
+.footer-links-terms ul li:first-child {
+  padding-left: 0;
+}
+
+.footer-links-terms ul li:last-child {
+  border-right: 0;
+}
+
+.footer-links-wrapper h3 {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.footer-wrapper ul li {
+  padding: 4px 0;
+}
+
+.upper-text-container {
+  border-bottom: 1px solid #d2d2d7;
+  padding: 17px 0 10px;
+  margin-bottom: 20px;
+}
+
+.upper-text-container a {
+  color: #515154;
+}
+
+/* Hero Sections Styling */
+.hero-section {
+  width: 100%;
+  min-height: 580px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  padding: 50px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding-top: 50px;
+}
+
+.hero-title {
+  font-size: 2.5em;
+  font-weight: 600;
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
+}
+
+.hero-subtitle {
+  font-size: 1.3em;
+  font-weight: 300;
+  margin-bottom: 15px;
+  color: #86868b;
+}
+
+.hero-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.hero-links a {
+  font-size: 1.1em;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.hero-links a:hover {
+  opacity: 0.7;
+}
+
+.link-primary {
+  color: #06c;
+}
+
+.link-light {
+  color: #2997ff;
+}
+
+.hero-image {
+  margin-top: 30px;
+  position: relative;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Specific Hero Section Backgrounds */
+.macbook-pro-section {
+  background-color: #fbfbfd;
+}
+
+.iphone-11-pro-section {
+  background-color: #000;
+}
+
+.iphone-11-section {
+  background-color: #fff;
+}
+
+/* Grid Section */
+.grid-section {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  max-width: 100%;
+  margin: 0;
+}
+
+.grid-item {
+  min-height: 580px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  padding: 50px 20px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.grid-content {
+  position: relative;
+  z-index: 2;
+  padding-top: 40px;
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  gap: 5px;
+}
+
+.apple-logo-small {
+  width: 20px;
+  height: auto;
+}
+
+.product-name {
+  font-size: 1.8em;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.grid-title {
+  font-size: 2.2em;
+  font-weight: 600;
+  margin-bottom: 5px;
+  letter-spacing: -0.5px;
+}
+
+.grid-subtitle {
+  font-size: 1.1em;
+  font-weight: 300;
+  margin-bottom: 15px;
+  color: #86868b;
+  line-height: 1.4;
+}
+
+.grid-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.grid-links a {
+  font-size: 1em;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.grid-links a:hover {
+  opacity: 0.7;
+}
+
+.grid-image {
+  margin-top: auto;
+  position: relative;
+  flex-grow: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.grid-image img {
+  max-width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+/* Specific Grid Item Backgrounds */
+.watch-section {
+  background-color: #f5f5f7;
+}
+
+.apple-card-section {
+  background-color: #fff;
+}
+
+.grid-con{
+  position: relative;
+}
+.base{
+  width:100%;
+  display:block;
+}
+.overlay{
+  position:absolute;
+  top: 130px;
+  left: 120px;
+}
+
+@media (max-width: 600px){
+  .overlay{
+    position:absolute;
+    top: 90px;
+    left: 10px;
+  }
+}
+
+.airpods-section {
+  background-color: #000;
+}
+
+.macbook-16-section {
+  background-color: #f5f5f7;
+}
+
+.ipad-section {
+  background-color: #f5f5f7;
+}
+
+
+
+/*Media Query*/
+/* Footer */
+@media (max-width: 768px) {
+  .footer-links-wrapper ul {
+    display: none;
+  }
+
+  .footer-links-wrapper h3 {
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .footer-links-wrapper h3:after {
+    font-family: "FontAwesome";
+    content: "\f067";
+    padding-left: 10px;
+    position: absolute;
+    right: 25px;
+  }
+}
+
+@media (min-width: 768px) {
+
+  /*Nav bar*/
+  .nav-item {
+    text-align: center !important;
+    padding: 0;
+    border-bottom: 0px;
+  }
+
+  /*Footer styling*/
+  .my-apple-wrapper {
+    border-bottom: 1px solid #d2d2d7;
+  }
+
+  /* Hero Sections */
+  .hero-title {
+    font-size: 3.5em;
+  }
+
+  .hero-subtitle {
+    font-size: 1.5em;
+  }
+
+  .hero-links a {
+    font-size: 1.2em;
+  }
+
+  .hero-section {
+    min-height: 692px;
+    padding: 60px 40px;
+  }
+
+  /* Grid Layout - 2 columns */
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .grid-item {
+    min-height: 580px;
+  }
+
+  .grid-title {
+    font-size: 2.8em;
+  }
+
+  .grid-subtitle {
+    font-size: 1.3em;
+  }
+
+  .product-name {
+    font-size: 2.2em;
+  }
+
+  .grid-links a {
+    font-size: 1.1em;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /*Footer styling*/
+  .copyright {
+    margin-top: 10px;
+  }
+
+  .footer-country {
+    margin-top: 10px;
+  }
+
+  .footer-links-terms {
+    margin-top: 10px;
+  }
+}
